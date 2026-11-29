@@ -1,0 +1,10 @@
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\bin\Debug\Simple-Snake-Game.exe.config
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\bin\Debug\Simple-Snake-Game.exe
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\bin\Debug\Simple-Snake-Game.pdb
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\obj\Debug\Simple-Snake-Game.csproj.AssemblyReference.cache
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\obj\Debug\Simple_Snake_Game.Form1.resources
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\obj\Debug\Simple_Snake_Game.Properties.Resources.resources
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\obj\Debug\Simple-Snake-Game.csproj.GenerateResource.cache
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\obj\Debug\Simple-Snake-Game.csproj.CoreCompileInputs.cache
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\obj\Debug\Simple-Snake-Game.exe
+F:\programming\c#-project\Simple-Snake-Game\Simple-Snake-Game\obj\Debug\Simple-Snake-Game.pdb
